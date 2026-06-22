@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>leeqai // CSS Test Playground</title>
+    
+    <!-- Load phông chữ chuẩn đã định nghĩa trong style.css -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Nhập file style.css để kiểm thử trực quan -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Sử dụng Tailwind CSS hỗ trợ dựng khung Grid/Flex nhanh chóng -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        syne: ['Syne', 'sans-serif'],
+                        space: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen py-16 px-4 sm:px-8 lg:px-16 flex flex-col items-center">
+
+    <!-- HEADER: GIỚI THIỆU PHÒNG THÍ NGHIỆM -->
+    <header class="text-center max-w-2xl mb-16 space-y-4">
+        <div class="inline-block px-3 py-1 bg-violet-500/10 border border-violet-500/20 text-xs font-bold text-violet-400 rounded-full tracking-wider uppercase font-space">
+            ⚡ leeqai.lab // CSS Sandbox
+        </div>
+        <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight font-syne text-white">
+            Hệ Thống <span class="glow-text-violet">Hiệu Ứng</span> <span class="glow-text-cyan">Bóng Bẩy</span>
+        </h1>
+        <p class="text-sm md:text-base text-slate-400 font-space max-w-lg mx-auto">
+            Giao diện minh họa toàn bộ các class Glassmorphism, Sheen phản quang và viền Neon cao cấp được cấu trúc sẵn để Sếp kiểm tra độ tương tác.
+        </p>
+    </header>
+
+    <!-- KHU VỰC THỬ NGHIỆM CHÍNH -->
+    <main class="w-full max-w-6xl space-y-12">
+
+        <!-- MỤC 1: GLOW TEXT & BUTTON SHINE -->
+        <section class="space-y-6">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-500 border-b border-slate-800 pb-2 font-space">
+                01 / Văn bản phát sáng & Nút bấm Neon
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Text demo -->
+                <div class="glossy-panel p-8 flex flex-col justify-center space-y-4">
+                    <p class="text-xs text-slate-500 font-bold font-space uppercase">Văn bản Gradient & Glow Shadow</p>
+                    <h3 class="text-3xl font-extrabold font-syne glow-text-violet">
+                        Violet Quantum Glow
+                    </h3>
+                    <h3 class="text-3xl font-extrabold font-syne glow-text-cyan">
+                        Cyan Holographic Wave
+                    </h3>
+                </div>
+
+                <!-- Button demo -->
+                <div class="glossy-panel p-8 flex flex-col justify-center items-start space-y-4">
+                    <p class="text-xs text-slate-500 font-bold font-space uppercase">Nút bấm phản hồi chuyển động</p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="glow-button px-8 py-3.5 text-sm font-bold font-space">
+                            Trải nghiệm dịch vụ
+                        </button>
+                        <button class="px-6 py-3.5 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 rounded-full text-xs font-bold text-slate-300 transition-all font-space">
+                            Tài liệu hướng dẫn
+                        </button>
+                    </div>
+                    <span class="text-[10px] text-slate-500 font-space font-medium">👉 Di chuột lên nút màu tím để xem dải màu hồng bùng nổ bóng bẩy!</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MỤC 2: GLASSMORPHISM CARDS WITH REFRACTION SHEEN -->
+        <section class="space-y-6">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-500 border-b border-slate-800 pb-2 font-space">
+                02 / Kính khúc xạ & Vệt sáng quét qua (Hover Sheen)
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="glossy-panel glossy-sheen project-card p-6 flex flex-col justify-between h-[280px]">
+                    <div class="space-y-3">
+                        <div class="text-3xl">🌐</div>
+                        <h3 class="text-xl font-bold font-syne text-white">Web Thể Hiện 3D</h3>
+                        <p class="text-xs text-slate-400 font-space leading-relaxed">
+                            Ứng dụng công nghệ Three.js tạo không gian chuyển động vô cực thu hút hàng triệu lượt xem.
+                        </p>
+                    </div>
+                    <div class="text-[10px] font-bold text-violet-400 uppercase tracking-wider font-space">Xem Chi Tiết ↗</div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glossy-panel glossy-sheen project-card p-6 flex flex-col justify-between h-[280px]">
+                    <div class="space-y-3">
+                        <div class="text-3xl">🎵</div>
+                        <h3 class="text-xl font-bold font-syne text-white">ASMR Audio Synth</h3>
+                        <p class="text-xs text-slate-400 font-space leading-relaxed">
+                            Bản giao hưởng âm thanh nảy bóng tương tác sử dụng Web Audio API chuẩn nốt ngũ âm.
+                        </p>
+                    </div>
+                    <div class="text-[10px] font-bold text-violet-400 uppercase tracking-wider font-space">Trải Nghiệm Ngay ↗</div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glossy-panel glossy-sheen project-card p-6 flex flex-col justify-between h-[280px]">
+                    <div class="space-y-3">
+                        <div class="text-3xl">🤖</div>
+                        <h3 class="text-xl font-bold font-syne text-white">Generative AI Lab</h3>
+                        <p class="text-xs text-slate-400 font-space leading-relaxed">
+                            Cơ chế tự động hóa phân tích dữ liệu, tự động render dịch vụ dựa trên tệp metadata.
+                        </p>
+                    </div>
+                    <div class="text-[10px] font-bold text-violet-400 uppercase tracking-wider font-space">Khởi Chạy ↗</div>
+                </div>
+
+            </div>
+            <p class="text-[11px] text-slate-500 font-space text-center">💡 Di chuyển chuột thật nhanh qua 3 thẻ trên để thấy vệt sáng pha lê quét chéo tinh tế!</p>
+        </section>
+
+        <!-- MỤC 3: GRADIENT BORDERS & CUSTOM SCROLLBAR -->
+        <section class="space-y-6">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-500 border-b border-slate-800 pb-2 font-space">
+                03 / Viền sắc cầu vồng mảnh & Thanh cuộn tùy biến
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                
+                <!-- Gradient Border Box -->
+                <div class="gradient-border-box h-[220px]">
+                    <div class="p-8 flex flex-col justify-center h-full space-y-3">
+                        <p class="text-xs text-slate-500 font-bold font-space uppercase">Mặt nạ viền cực mảnh (1.5px)</p>
+                        <h3 class="text-xl font-bold font-syne text-white">Gradient Mask Borders</h3>
+                        <p class="text-xs text-slate-400 font-space leading-relaxed">
+                            Viền sắc nét siêu mỏng tự động biến đổi dải màu sang tông Neon khi Sếp hover qua chiếc hộp này.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Scrollbar Showcase -->
+                <div class="glossy-panel p-6 h-[220px] flex flex-col">
+                    <p class="text-xs text-slate-500 font-bold font-space uppercase mb-3">Thanh cuộn phong cách tối giản</p>
+                    <div class="flex-1 overflow-y-auto pr-2 space-y-3 text-xs text-slate-400 font-space">
+                        <p>Đây là khu vực hiển thị thanh cuộn (scrollbar) đặc trưng của leeqai.lab. Khi vùng dữ liệu bị tràn, thanh cuộn tím viền đen mỏng sẽ tự động xuất hiện.</p>
+                        <p>Sếp có thể cuộn chuột trực tiếp ở hộp này để thấy độ mượt mà của thanh cuộn custom.</p>
+                        <p>Các dải màu gradient trên nền tối Space Black được cân chỉnh để phản quang xuất sắc nhất trên màn hình máy tính.</p>
+                        <p>Dự án của Sếp giờ đây sẽ khoác lên mình một giao diện mượt mà, bóng bẩy và chuyên nghiệp, sẵn sàng đón các tệp khách hàng cao cấp!</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-20 text-center text-xs text-slate-600 font-space">
+        leeqai.lab // Sản xuất tự động bởi Tech Lead 2026.
+    </footer>
+
+</body>
+</html>
